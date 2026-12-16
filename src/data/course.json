@@ -1,0 +1,410 @@
+[
+ {
+  "hole": 1,
+  "vimeo": "838614118",
+  "h": "0e3da8f105",
+  "white": {
+   "yards": 346,
+   "metres": 316,
+   "par": 4,
+   "si": 14
+  },
+  "yellow": {
+   "yards": 336,
+   "metres": 307,
+   "par": 4,
+   "si": 14
+  },
+  "red": {
+   "yards": 284,
+   "metres": 260,
+   "par": 4,
+   "si": 8
+  }
+ },
+ {
+  "hole": 2,
+  "vimeo": "838614233",
+  "h": "1da4d14ada",
+  "white": {
+   "yards": 354,
+   "metres": 324,
+   "par": 4,
+   "si": 8
+  },
+  "yellow": {
+   "yards": 344,
+   "metres": 314,
+   "par": 4,
+   "si": 8
+  },
+  "red": {
+   "yards": 284,
+   "metres": 260,
+   "par": 4,
+   "si": 14
+  }
+ },
+ {
+  "hole": 3,
+  "vimeo": "838614340",
+  "h": "4b3adce183",
+  "white": {
+   "yards": 339,
+   "metres": 310,
+   "par": 4,
+   "si": 16
+  },
+  "yellow": {
+   "yards": 328,
+   "metres": 300,
+   "par": 4,
+   "si": 16
+  },
+  "red": {
+   "yards": 318,
+   "metres": 291,
+   "par": 4,
+   "si": 12
+  }
+ },
+ {
+  "hole": 4,
+  "vimeo": "838614437",
+  "h": "aabd5c0335",
+  "white": {
+   "yards": 409,
+   "metres": 374,
+   "par": 4,
+   "si": 4
+  },
+  "yellow": {
+   "yards": 395,
+   "metres": 361,
+   "par": 4,
+   "si": 4
+  },
+  "red": {
+   "yards": 369,
+   "metres": 291,
+   "par": 4,
+   "si": 4
+  }
+ },
+ {
+  "hole": 5,
+  "vimeo": "838614532",
+  "h": "0246ecc242",
+  "white": {
+   "yards": 201,
+   "metres": 183,
+   "par": 3,
+   "si": 12
+  },
+  "yellow": {
+   "yards": 191,
+   "metres": 175,
+   "par": 3,
+   "si": 12
+  },
+  "red": {
+   "yards": 182,
+   "metres": 166,
+   "par": 3,
+   "si": 16
+  }
+ },
+ {
+  "hole": 6,
+  "vimeo": "838614627",
+  "h": "cf355ab5f8",
+  "white": {
+   "yards": 365,
+   "metres": 333,
+   "par": 4,
+   "si": 6
+  },
+  "yellow": {
+   "yards": 355,
+   "metres": 325,
+   "par": 4,
+   "si": 6
+  },
+  "red": {
+   "yards": 309,
+   "metres": 282,
+   "par": 4,
+   "si": 10
+  }
+ },
+ {
+  "hole": 7,
+  "vimeo": "838614711",
+  "h": "5e50910d75",
+  "white": {
+   "yards": 135,
+   "metres": 123,
+   "par": 3,
+   "si": 18
+  },
+  "yellow": {
+   "yards": 125,
+   "metres": 114,
+   "par": 3,
+   "si": 18
+  },
+  "red": {
+   "yards": 125,
+   "metres": 114,
+   "par": 3,
+   "si": 18
+  }
+ },
+ {
+  "hole": 8,
+  "vimeo": "838614819",
+  "h": "9afbc1adb2",
+  "white": {
+   "yards": 412,
+   "metres": 376,
+   "par": 4,
+   "si": 2
+  },
+  "yellow": {
+   "yards": 405,
+   "metres": 370,
+   "par": 4,
+   "si": 2
+  },
+  "red": {
+   "yards": 359,
+   "metres": 328,
+   "par": 4,
+   "si": 2
+  }
+ },
+ {
+  "hole": 9,
+  "vimeo": "838614937",
+  "h": "afffeef750",
+  "white": {
+   "yards": 512,
+   "metres": 468,
+   "par": 5,
+   "si": 10
+  },
+  "yellow": {
+   "yards": 507,
+   "metres": 463,
+   "par": 5,
+   "si": 10
+  },
+  "red": {
+   "yards": 445,
+   "metres": 406,
+   "par": 5,
+   "si": 6
+  }
+ },
+ {
+  "hole": 10,
+  "vimeo": "838615035",
+  "h": "f94f7ae792",
+  "white": {
+   "yards": 197,
+   "metres": 180,
+   "par": 3,
+   "si": 11
+  },
+  "yellow": {
+   "yards": 195,
+   "metres": 178,
+   "par": 3,
+   "si": 11
+  },
+  "red": {
+   "yards": 174,
+   "metres": 159,
+   "par": 3,
+   "si": 15
+  }
+ },
+ {
+  "hole": 11,
+  "vimeo": "838615139",
+  "h": "f496668904",
+  "white": {
+   "yards": 465,
+   "metres": 425,
+   "par": 4,
+   "si": 1
+  },
+  "yellow": {
+   "yards": 459,
+   "metres": 419,
+   "par": 4,
+   "si": 1
+  },
+  "red": {
+   "yards": 451,
+   "metres": 412,
+   "par": 5,
+   "si": 13
+  }
+ },
+ {
+  "hole": 12,
+  "vimeo": "838615213",
+  "h": "e63ce37d60",
+  "white": {
+   "yards": 425,
+   "metres": 388,
+   "par": 4,
+   "si": 3
+  },
+  "yellow": {
+   "yards": 394,
+   "metres": 360,
+   "par": 4,
+   "si": 3
+  },
+  "red": {
+   "yards": 372,
+   "metres": 340,
+   "par": 4,
+   "si": 1
+  }
+ },
+ {
+  "hole": 13,
+  "vimeo": "838615300",
+  "h": "9d910f7bac",
+  "white": {
+   "yards": 171,
+   "metres": 156,
+   "par": 3,
+   "si": 15
+  },
+  "yellow": {
+   "yards": 163,
+   "metres": 149,
+   "par": 3,
+   "si": 15
+  },
+  "red": {
+   "yards": 155,
+   "metres": 142,
+   "par": 3,
+   "si": 9
+  }
+ },
+ {
+  "hole": 14,
+  "vimeo": "838615378",
+  "h": "cd8aec316a",
+  "white": {
+   "yards": 337,
+   "metres": 308,
+   "par": 4,
+   "si": 11
+  },
+  "yellow": {
+   "yards": 327,
+   "metres": 299,
+   "par": 4,
+   "si": 13
+  }
+ },
+ {
+  "hole": 15,
+  "vimeo": "838615448",
+  "h": "e9e0bb4892",
+  "white": {
+   "yards": 383,
+   "metres": 350,
+   "par": 4,
+   "si": 7
+  },
+  "yellow": {
+   "yards": 372,
+   "metres": 340,
+   "par": 4,
+   "si": 7
+  },
+  "red": {
+   "yards": 306,
+   "metres": 279,
+   "par": 4,
+   "si": 5
+  }
+ },
+ {
+  "hole": 16,
+  "vimeo": "838615524",
+  "h": "f4f8d48dc8",
+  "white": {
+   "yards": 416,
+   "metres": 380,
+   "par": 4,
+   "si": 5
+  },
+  "yellow": {
+   "yards": 406,
+   "metres": 371,
+   "par": 4,
+   "si": 5
+  },
+  "red": {
+   "yards": 379,
+   "metres": 346,
+   "par": 4,
+   "si": 3
+  }
+ },
+ {
+  "hole": 17,
+  "vimeo": "838615601",
+  "h": "450a110df4",
+  "white": {
+   "yards": 158,
+   "metres": 144,
+   "par": 3,
+   "si": 17
+  },
+  "yellow": {
+   "yards": 144,
+   "metres": 131,
+   "par": 3,
+   "si": 17
+  },
+  "red": {
+   "yards": 143,
+   "metres": 130,
+   "par": 3,
+   "si": 17
+  }
+ },
+ {
+  "hole": 18,
+  "vimeo": "838614026",
+  "h": "88eb75623e",
+  "white": {
+   "yards": 514,
+   "metres": 470,
+   "par": 5,
+   "si": 9
+  },
+  "yellow": {
+   "yards": 483,
+   "metres": 441,
+   "par": 5,
+   "si": 9
+  },
+  "red": {
+   "yards": 458,
+   "metres": 419,
+   "par": 5,
+   "si": 7
+  }
+ }
+]
