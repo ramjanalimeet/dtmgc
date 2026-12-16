@@ -49,3 +49,68 @@
   const yr = document.getElementById('year');
   if (yr) yr.textContent = new Date().getFullYear();
 })();
+
+// Course hole explorer: tabs, prev/next, and click-to-load Vimeo flyovers
+(() => {
+  const root = document.querySelector('.hole-explorer');
+  if (!root) return;
+  const tabs = [...root.querySelectorAll('[role="tab"]')];
+  const panels = [...root.querySelectorAll('[role="tabpanel"]')];
+
+  const stopVideos = () => root.querySelectorAll('.hole-video iframe').forEach(f => {
+    const box = f.parentElement; f.remove(); box.querySelector('.play').hidden = false;
+  });
+
+  const select = (i, focus) => {
+    if (i < 0 || i >= tabs.length) return;
+    stopVideos();
+    tabs.forEach((t, j) => {
+      const on = i === j;
+      t.setAttribute('aria-selected', String(on));
+      t.tabIndex = on ? 0 : -1;
+      panels[j].hidden = !on;
+    });
+    if (focus) tabs[i].focus();
+    history.replaceState(null, '', '#hole-' + (i + 1));
+  };
+
+  tabs.forEach((t, i) => {
+    t.addEventListener('click', () => select(i));
+    t.addEventListener('keydown', e => {
+      const k = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[e.key];
+      if (k) { e.preventDefault(); select((i + k + tabs.length) % tabs.length, true); }
+      if (e.key === 'Home') { e.preventDefault(); select(0, true); }
+      if (e.key === 'End') { e.preventDefault(); select(tabs.length - 1, true); }
+    });
+  });
+
+  root.addEventListener('click', e => {
+    const step = e.target.closest('[data-step]');
+    if (step) {
+      const cur = tabs.findIndex(t => t.getAttribute('aria-selected') === 'true');
+      select(cur + Number(step.dataset.step));
+      return;
+    }
+    const play = e.target.closest('.play');
+    if (play) {
+      const box = play.parentElement;
+      const f = document.createElement('iframe');
+      f.src = box.dataset.src;
+      f.title = box.dataset.title;
+      f.allow = 'autoplay; fullscreen; picture-in-picture';
+      f.allowFullscreen = true;
+      play.hidden = true;
+      box.appendChild(f);
+    }
+  });
+
+  const fromHash = () => {
+    const m = location.hash.match(/^#hole-(\d+)$/);
+    if (m) {
+      select(Number(m[1]) - 1);
+      root.scrollIntoView();
+    }
+  };
+  fromHash();
+  window.addEventListener('hashchange', fromHash);
+})();

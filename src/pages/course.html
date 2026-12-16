@@ -1,0 +1,102 @@
+<!--{"title":"The Course | 18 Holes Inside Doncaster Racecourse | Doncaster Town Moor GC","description":"Explore Doncaster Town Moor's 18-hole, par 69 course set inside Doncaster Racecourse. Hole-by-hole flyovers, full scorecard and course layout.","nav":"course"}-->
+<section class="page-hero">
+  <img src="assets/img/course-fairway.webp" alt="" width="1024" height="653">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a> / The Course</nav>
+    <span class="eyebrow">The Course</span>
+    <h1>18 holes in the heart of <em>Doncaster Racecourse.</em></h1>
+    <p class="lead">Doncaster Town Moor boasts some of the best greens in South Yorkshire. Watch every hole before you play, then book your round.</p>
+    <div class="hero-facts">
+      <span><strong>Par {{par}}</strong> from the whites</span>
+      <span><strong>{{white_yards}}</strong> yards</span>
+      <span><strong>Flat</strong>, an easy walk</span>
+    </div>
+    <div class="btn-row">
+      <a class="btn btn-gold" href="https://visitors.brsgolf.com/doncastertownmoor" rel="noopener" data-cta="course-hero-book">Book a tee time</a>
+      <a class="btn btn-ghost" href="#flyovers">Watch the flyovers</a>
+    </div>
+  </div>
+</section>
+
+<nav class="subnav" aria-label="On this page">
+  <div class="wrap">
+    <a href="#flyovers">Hole-by-hole flyovers</a>
+    <a href="#scorecard">Scorecard</a>
+    <a href="#layout">Course layout</a>
+    <a href="#slope">Course slope</a>
+  </div>
+</nav>
+
+<section class="section" id="flyovers">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Hole-by-hole flyovers</span>
+      <h2>Play it in your head first.</h2>
+      <p class="lead">Pick a hole to see its yardage from every tee and watch the drone flyover.</p>
+    </div>
+    <div class="reveal">
+      {{hole_explorer}}
+    </div>
+  </div>
+</section>
+
+<section class="section bg-cream" id="scorecard">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Scorecard</span>
+      <h2>The card, tee by tee.</h2>
+    </div>
+    <div class="course-stats reveal">
+      <div><strong>{{white_yards}}</strong><span>White tees, yards</span></div>
+      <div><strong>{{yellow_yards}}</strong><span>Yellow tees, yards</span></div>
+      <div><strong>{{red_yards}}</strong><span>Red tees, yards*</span></div>
+      <div><strong>{{par}}</strong><span>Par (white &amp; yellow)</span></div>
+    </div>
+    <div class="reveal">{{scorecard}}</div>
+    <p class="note" style="margin-top:16px">* Red-tee totals exclude hole 14, which has no published red-tee data. Par and stroke index are shown for white tees; yellow-tee SI differs only on hole 14 (SI 13).</p>
+  </div>
+</section>
+
+<section class="section" id="layout">
+  <div class="wrap split">
+    <div class="reveal">
+      <span class="eyebrow">Course layout</span>
+      <h2>Golf inside the racetrack.</h2>
+      <p class="lead">The whole course sits inside the Doncaster Racecourse track, as the aerial view shows. Golf has been played on this common since 1895.</p>
+      <ul class="checks">
+        <li>18 holes on a flat, walkable layout</li>
+        <li>Buggies available for £25 a round</li>
+        <li>Practice area for warming up before your round</li>
+      </ul>
+      <div class="btn-row">
+        <a class="btn btn-green" href="visitors.html">Green fees &amp; booking</a>
+      </div>
+    </div>
+    <div class="reveal" style="display:grid;gap:18px">
+      <div class="img-card"><img src="assets/img/course-map.webp" alt="Stylised map of all 18 holes inside the racecourse" loading="lazy"></div>
+      <div class="img-card"><img src="assets/img/aerial.webp" alt="Aerial view of the course and the racecourse" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<section class="section bg-cream" id="slope">
+  <div class="wrap">
+    <div class="callout reveal">
+      <svg><use href="#i-flag"/></svg>
+      <p><strong>Course slope rating:</strong> the club publishes its slope details through a QR code panel. Ask the pro shop on <a href="tel:01302533167,2">01302 533167, option 2</a> to work out your course handicap.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section final">
+  <img src="assets/img/buggy.webp" alt="" loading="lazy">
+  <div class="wrap">
+    <span class="eyebrow">Ready to play?</span>
+    <h2>Book your round at Town Moor.</h2>
+    <p class="lead">Green fees from £30 on weekdays and £35 at weekends.</p>
+    <div class="btn-row">
+      <a class="btn btn-gold" href="https://visitors.brsgolf.com/doncastertownmoor" rel="noopener" data-cta="course-final-book"><svg><use href="#i-cal"/></svg>Book a tee time</a>
+      <a class="btn btn-ghost" href="membership.html">Or join from £995 a year</a>
+    </div>
+  </div>
+</section>
